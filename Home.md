@@ -1,1 +1,2 @@
-Welcome to the droplets wiki!
+# Welcome to the Droplets!
+A HTML, CSS, and JavaScript framework for Instructional Designers.
