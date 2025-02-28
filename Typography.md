@@ -1,4 +1,3 @@
-# Typography
 ## Headings
 Six levels of headings are available in HTML. The heading elements are defined with h1 to h6 with h1 being the highest level or most important and h6 being the lowest level or least important.
 ```
